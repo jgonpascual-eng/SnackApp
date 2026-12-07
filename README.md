@@ -24,5 +24,4 @@ Aplicación móvil nativa para Android enfocada en el registro y seguimiento de 
 
 1. Clona el repositorio:
    ```bash
-   git clone [https://github.com/jgonpascual-eng/SnackApp.git](https://github.com/jgonpascual-eng/SnackApp.git)
-   
+  git clone [https://github.com/jgonpascual-eng/SnackApp.git](https://github.com/jgonpascual-eng/SnackApp.git)
