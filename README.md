@@ -27,4 +27,4 @@ En desarrollo. Próximos pasos: [1-2 cosas reales que quieras añadir, por ejemp
 
 ## Autor
 
-Jorge González Pascual · [LinkedIn](www.linkedin.com/in/jorge-gonzalez-pascual)
+Jorge González Pascual · [LinkedIn](https://www.linkedin.com/in/jorge-gonzalez-pascual)
