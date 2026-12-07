@@ -22,6 +22,11 @@ Aplicación móvil nativa para Android enfocada en el registro y seguimiento de 
 
 ## Instalación y ejecución
 
-1. Clona el repositorio:
-   ```bash
-   git clone [https://github.com/jgonpascual-eng/SnackApp.git](https://github.com/jgonpascual-eng/SnackApp.git)
+1. Clona el repositorio: `git clone https://github.com/jgonpascual-eng/SnackApp.git`
+2. Abre el proyecto en **Android Studio**.
+3. Espera a que finalice la sincronización de **Gradle**.
+4. Ejecuta la aplicación en un emulador o dispositivo físico Android.
+
+## Autor
+
+**Jorge González Pascual** · [LinkedIn](https://www.linkedin.com/in/jorge-gonzalez-pascual)
