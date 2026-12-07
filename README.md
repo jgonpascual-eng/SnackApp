@@ -1,30 +1,28 @@
 # SnackApp
 
-App Android de entrenamiento personal en desarrollo, hecha como proyecto de práctica para aprender desarrollo móvil.
+Aplicación móvil nativa para Android enfocada en el registro y seguimiento de entrenamientos personales. Desarrollada bajo paradigma declarativo con Kotlin y Jetpack Compose.
 
-## Qué incluye hoy
+## Funcionalidades actuales
 
-- Ficha de workout con [qué datos muestra: ejercicios, series, etc.]
-- Navegación con barra superior (TopAppBar)
+* **Ficha de entrenamiento (Workout):** Visualización estructurada de rutinas, ejercicios, series y repeticiones.
+* **Navegación fluida:** Arquitectura de navegación entre vistas implementada mediante `TopAppBar` y gestión de estado reactivo.
 
-## Tecnologías
+## Stack tecnológico
 
-- Kotlin
-- Jetpack Compose
-- Android Studio / Gradle
-- Git y GitHub
+* **Lenguaje:** Kotlin
+* **UI Framework:** Jetpack Compose (Material Design 3)
+* **Entorno y build:** Android Studio, Gradle (Kotlin DSL)
+* **Control de versiones:** Git y GitHub
 
-## Estado del proyecto
+## Hoja de ruta (Próximos pasos)
 
-En desarrollo. Próximos pasos: [1-2 cosas reales que quieras añadir, por ejemplo guardar datos, más pantallas o consumo de una API].
+* Persistencia local de rutinas y progreso mediante base de datos **Room (SQLite)**.
+* Implementación de arquitectura **MVVM** con `ViewModel` y `StateFlow`.
+* Consumo de API REST externa para catálogo de ejercicios.
 
-## Cómo ejecutarlo
+## Instalación y ejecución
 
-1. Clona el repositorio: `https://github.com/jgonpascual-eng/SnackApp.git`
-2. Ábrelo con Android Studio.
-3. Espera a que termine la sincronización de Gradle.
-4. Ejecútalo en un emulador o en un móvil Android.
-
-## Autor
-
-Jorge González Pascual · [LinkedIn](https://www.linkedin.com/in/jorge-gonzalez-pascual)
+1. Clona el repositorio:
+   ```bash
+   git clone [https://github.com/jgonpascual-eng/SnackApp.git](https://github.com/jgonpascual-eng/SnackApp.git)
+   
